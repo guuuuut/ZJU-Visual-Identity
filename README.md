@@ -64,7 +64,7 @@ This is an unofficial, independently maintained project. All rights in the origi
 
 ### 英文版标识
 
-[英文横向组合 SVG](<英文组合 - English Lockup/标准蓝.svg>) 采用求是蓝，左侧复用原版圆形校标。右侧参考官网页眉的双行衬线排版，采用近似字体 Crimson Pro Medium，重新调整字距后直接转曲。官网公开资料未标注这组字样的具体字体。
+[英文横向组合 SVG](<英文组合 - English Lockup/标准蓝.svg>) 采用求是蓝，左侧复用原版圆形校标。右侧参照官网品牌页的传统双行组合，逐字手工调整衬线、笔画和字距，以矢量路径保存。官网公开资料未标注原字体，本文件为非官方参考稿。[浙江大学英文官网 Logo 页面](https://www.zju.edu.cn/english/2023/0323/c74903a2732011/page.htm)
 
 浙江大学英文官网页眉使用「圆形校标 + 两行英文校名」组合。右侧只有 `ZHEJIANG UNIVERSITY`，左侧仍是含中英文的圆形校标。[浙江大学英文官网](https://www.zju.edu.cn/english/) · [官网页眉透明 PNG](https://www.zju.edu.cn/_upload/tpl/0b/85/2949/template2949/data/logo.png)
 
